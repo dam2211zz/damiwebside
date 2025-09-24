@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+      <!--Navigasjonbar-->
+<nav>
+    <ul>
+       <li><a href="index.html">Forside</a></li>
+       <li><a href="video.html">Video</a></li>
+       <li><a href="Kontakt.html">kontakt</a></li>
+    </ul>
+
+</nav>
+
+<div class="contact-container"> <!--detter på topen er class jeg trenger for og redigere i css men form action er for og kunne få gmailen sendt fra netsiden web3forms som sender gmail til meg når du fyller ut noen på kontakt meg delen på siden-->
+<form action="https://api.web3forms.com/submit" method="post" class="contact-left">
+<div class="contact-left-titile">
+    <h2>Kontakt Meg</h2> <!--dete er teksten som står på siden kontakt der er i en div class contact left så jeg kan redigere den i css med og skrive .kontakt-left-titile-->
+    <hr>
+</div>
+<input type="hidden" name="access_key" value="d4810732-29b1-4afb-91e6-120dab87619a"> <!--dete er en key netsiden sende meg på gmail da jeg lagde bruker og den er en key du trenger i koden så at gmailen blir send til meg fori den koden er kobla til gmailen min-->
+<input type="text" name="name" placeholder="Dit navn" class="contact-inputs" required> <!--de to under er koder som lager bloken der du skriver in navn og email da du skal send meg en gmail på kontakt siden-->
+<input type="email" name="email" placeholder="Din email" class="contact-inputs" required>
+<textarea name="message" placeholder="Din Melding" class="contact-inputs" required></textarea><!--dene er textarea fordi det er her jeg du skriver in meldinger sån at du kan gjøre den støre på siden hvis du  trenger det-->
+<button type="submit">Send</button> <!--dette er knappen du må trykke for o sende meg en gmail-->
+</form>
+<div class="contact right"> <!--og dette er bilde på kontakt siden min som er på høye side -->
+    <img src="media/teamviewer-mac-icon-100800939-orig.webp" width="650" height="400" alt="">
+</div>
+
+
+  
+
+
+
+
+</body>
+</html>

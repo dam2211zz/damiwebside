@@ -1,0 +1,92 @@
+ul { /*detter for og style navigasjon baren for og byte på farge på den pading margin og såne ting*/
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #1589b7;
+  }
+  
+  li {
+    float: left;/*dette er for at de forskjelige sidene på navigasjoen baren starter på venstre side*/
+  }
+  
+  li a {
+    display: block; /*detter er for og byte på farge på teksten på navigasjonbaren og hvor i boksene den skal være her er det at den skal være centra*/
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+  }
+  
+  /* byte på hover farge */
+  li a:hover {
+    background-color: #111;
+  }
+
+  
+ 
+.contact-container{ /*dette er for at hvis du ikke har dette som kommr alt på siden opp i høyre ghørne det sån at det kommer på miten av skjermen*/
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  
+
+}
+
+.contact-left{ /*detter er sån boksene der du skriver in er på midten på venstre side hvis du ikke hade hat de kodene så hade kolumnene kommet helt bort til høye side og de hade ikke være mellomrom ved dem*/
+  display: flex;
+  flex-direction: column;/*så har du at det er column og at mellom rome mellom boksene er 20px*/
+  align-items: start;
+  gap: 20px;
+
+}
+.contact-left h2{ /*dette er styilngen av teksten konakt */
+  color: black;
+}
+
+
+.contact-inputs{ /*helle dene contact inputs er for og rediger selve boksene fargen på den og fargen på teksten når du skriver i boksen*/
+  width: 400px;
+  height: 50px;    
+  border: none;
+  outline: none;
+  padding-left: 25px;
+  font-weight: 500; /*og så fonter og border*/
+  color: #000000;
+  border-radius: 50px;
+  background-color: #25a9dd;
+}
+
+.contact-left button{ /*detter er koder for og rediger påp størelse og farge på knappen på kontakt siden*/
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+  font-size: 16px;
+  color: #25a9dd;
+  gap: 10px;
+  border: none;
+  border-radius: 50px;
+
+}
+
+.center{
+  display: block; /*dette er for at bilde på forsiden kommer i miten av skjermen*/
+  margin-left: auto;
+  margin-right: auto;
+  width: 70%;
+  height: 70%;
+}
+
+
+.container{ /*dette er så at thumbnail bilde ikke blir for stort over hele skjermen*/
+  width: 600px;
+  margin: 50px auto;
+}
+
+.container h1{ /*og dette er for at texten over vidioen kommer på midten størelse på den og farge*/
+    text-align: center;
+  font-size: 60px;
+  color: #25a9dd;
+
+}
